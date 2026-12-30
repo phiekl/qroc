@@ -17,7 +17,7 @@ your own code.
 
 ## Installing the app
 
-[<img src="doc/badge_obtainium.png" alt="Get it on Obtainium" height="72">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%20%22se.pxy.qroc%22%2C%20%22name%22%3A%20%22QROC%22%2C%20%22author%22%3A%20%22PXY%22%2C%20%22url%22%3A%20%22https%3A%2F%2Fpxy.se%2Fapk%2Fqroc-release-signed.apk%22%2C%20%22additionalSettings%22%3A%20%22%7B%5C%22versionSource%5C%22%3A%20%5C%22apk%5C%22%2C%20%5C%22allowedSigningCertHashes%5C%22%3A%20%5C%22A4%3AF2%3A6D%3A16%3AAF%3AF5%3A2A%3A35%3AEA%3AB6%3AFF%3A1C%3A49%3A41%3AE7%3A4E%3AB1%3A93%3AB3%3A5B%3AB2%3A00%3A2E%3AE2%3AC6%3A05%3A09%3A1C%3A06%3A03%3AB4%3A7D%5C%22%7D%22%7D)
+[<img src="doc/badge_obtainium.png" alt="Get it on Obtainium" height="72">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%20%22se.pxy.qroc%22%2C%20%22name%22%3A%20%22QROC%22%2C%20%22author%22%3A%20%22PXY%22%2C%20%22url%22%3A%20%22https%3A%2F%2Fpxy.se%2Fapk%2Fqroc.apk%22%2C%20%22additionalSettings%22%3A%20%22%7B%5C%22versionSource%5C%22%3A%20%5C%22apk%5C%22%2C%20%5C%22allowedSigningCertHashes%5C%22%3A%20%5C%22A4%3AF2%3A6D%3A16%3AAF%3AF5%3A2A%3A35%3AEA%3AB6%3AFF%3A1C%3A49%3A41%3AE7%3A4E%3AB1%3A93%3AB3%3A5B%3AB2%3A00%3A2E%3AE2%3AC6%3A05%3A09%3A1C%3A06%3A03%3AB4%3A7D%5C%22%7D%22%7D)
 
 [Obtainium](https://obtainium.imranr.dev) is the recommended way to install the
 app. It also tells you when there is a new version. Obtainium 1.7.6 or later is
@@ -25,7 +25,7 @@ recommended, as its **Version from APK** feature reads the app's real version.
 Open the badge's link on your phone to add the app with this address:
 
 ```
-https://pxy.se/apk/qroc-release-signed.apk
+https://pxy.se/apk/qroc.apk
 ```
 
 Android only checks that an update is signed with the same key as the installed

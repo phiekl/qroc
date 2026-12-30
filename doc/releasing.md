@@ -284,7 +284,7 @@ yubikey-agent -l ~/agent.9c -s 9c
    `go install pxy.se/go/qroc/cmd/qroc@latest` then installs the new one.
 2. Create a new [GitHub release](https://github.com/phiekl/qroc/releases) and
    attach the six files.
-3. Upload the APK as `https://pxy.se/apk/qroc-release-signed.apk` as well.
+3. Upload the APK as `https://pxy.se/apk/qroc.apk` as well.
    Every release replaces the one before it at the same address.
 4. Start another disposable VM.
    1. Download the release files.
