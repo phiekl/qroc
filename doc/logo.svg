@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<!-- The paths and colours are the same as in the app's logo.xml, wordmark.xml
+     and colors.xml. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="96" viewBox="0 0 151 48">
+  <title>QROC</title>
+  <rect width="151" height="48" rx="6" fill="#050401" />
+  <g fill="#FFB849" fill-rule="evenodd">
+    <path transform="translate(8 8)"
+        d="M0,0h14v14h-14z M3,3h8v8h-8z M5,5h4v4h-4z
+            M18,0h14v14h-14z M21,3h8v8h-8z M23,5h4v4h-4z
+            M0,18h14v14h-14z M3,21h8v8h-8z M5,23h4v4h-4z
+            M18,23h2v-3h2v-2h6v2h2v3h2v9h-14z M23,21h4v2h-4z M24,26h2v4h-2z" />
+    <path transform="translate(50 9) scale(3)"
+        d="M1,1H6V2H7V8H6V9H7V10H5V9H1V8H0V2H1Z
+            M2,2H5V6H3V7H4V8H2Z
+            M8,1H14V2H15V5H14V6H13V7H14V8H15V9H13V8H12V7H11V6H10V9H8Z
+            M10,2H13V5H10Z
+            M17,1H22V2H23V8H22V9H17V8H16V2H17Z M18,2H21V8H18Z
+            M25,1H30V2H31V4H29V2H26V8H29V6H31V8H30V9H25V8H24V2H25Z" />
+  </g>
+</svg>

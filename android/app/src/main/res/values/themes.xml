@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<resources>
+    <style name="Theme.QROC" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/terminal</item>
+        <item name="android:colorBackground">@color/terminal</item>
+        <item name="android:colorAccent">@color/amber</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColorPrimary">@color/paper</item>
+        <item name="android:textColorHint">@color/hint</item>
+        <item name="android:textViewStyle">@style/TerminalText</item>
+        <item name="android:buttonStyle">@style/Action</item>
+    </style>
+
+    <style name="TerminalText" parent="android:Widget.TextView">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/paper</item>
+        <item name="android:breakStrategy">simple</item>
+    </style>
+
+    <style name="Line" parent="TerminalText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="Line.Title">
+        <item name="android:accessibilityHeading">true</item>
+        <item name="android:drawableStart">@drawable/prompt</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:textColor">@color/amber</item>
+        <item name="android:textSize">23sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginVertical">14dp</item>
+    </style>
+
+    <style name="Line.Legend">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:paddingHorizontal">6dp</item>
+        <item name="android:background">@color/terminal</item>
+        <item name="android:textColor">@color/amber</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+
+    <style name="Line.Data">
+        <item name="android:textIsSelectable">true</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingVertical">8dp</item>
+    </style>
+
+    <style name="Action" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/action</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/action</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:paddingHorizontal">4dp</item>
+        <item name="android:paddingVertical">8dp</item>
+    </style>
+
+    <style name="Action.Row">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">start|center_vertical</item>
+    </style>
+
+    <style name="Action.Row.Choice">
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/choice</item>
+        <item name="android:drawableEnd">@drawable/prompt</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:paddingHorizontal">14dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Action.Primary">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:background">@drawable/primary</item>
+        <item name="android:textColor">@color/terminal</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">54dp</item>
+    </style>
+
+    <style name="Screen">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:fillViewport">true</item>
+    </style>
+
+    <style name="Column">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="Column.Page">
+        <item name="android:paddingHorizontal">18dp</item>
+        <item name="android:paddingVertical">12dp</item>
+    </style>
+
+    <style name="Column.Panel">
+        <item name="android:background">@drawable/panel</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <!-- The label straddles the top border of the inset background. -->
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingHorizontal">12dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <style name="Illustration">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">76dp</item>
+        <item name="android:layout_marginVertical">12dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+</resources>

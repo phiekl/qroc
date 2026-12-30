@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="256dp"
+    android:height="80dp"
+    android:viewportWidth="64"
+    android:viewportHeight="20">
+    <path
+        android:fillColor="@color/amber"
+        android:fillType="evenOdd"
+        android:pathData="M1,10h1v1h-1z M4,10h1v1h-1z M7,10h1v1h-1z M10,10h1v1h-1z M13,10h1v1h-1z M16,10h1v1h-1z M47,10h1v1h-1z M50,10h1v1h-1z M53,10h1v1h-1z M56,10h1v1h-1z M59,10h1v1h-1z M62,10h1v1h-1z
+            M21,7h1v-2h2v-1h6v1h2v2h1v2h10v2h-1v3h-2v-3h-2v2h-2v-2h-3v2h-1v2h-2v1h-6v-1h-2v-2h-1z M23,8h1v-1h1v-1h4v1h1v1h1v4h-1v1h-1v1h-4v-1h-1v-1h-1z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Screen">
+
+    <LinearLayout style="@style/Column.Page">
+
+        <include layout="@layout/header" />
+
+        <TextView
+            style="@style/Line.Title"
+            android:text="@string/licences" />
+
+        <TextView
+            android:id="@+id/licences"
+            style="@style/Line"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

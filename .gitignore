@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+.kotlin/
+.ruff_cache/
+/android/app/src/main/assets/licences.txt
+/android/app/src/main/jniLibs/
+/deps/
+/downloads/
+/go.work
+/go.work.sum
+__pycache__/
+build/
+local.properties

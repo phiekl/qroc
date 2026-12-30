@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="320dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:fillColor="@color/amber"
+        android:fillType="evenOdd"
+        android:pathData="M1,13v-12h12v1h-11v11z M87,1h12v12h-1v-11h-11z M1,87h1v11h11v1h-12z M98,87h1v12h-12v-1h11z" />
+</vector>

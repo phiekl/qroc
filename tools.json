@@ -1,0 +1,64 @@
+{
+  "key-servers": [
+    "https://keyserver.ubuntu.com",
+    "https://keys.openpgp.org"
+  ],
+  "maven": {
+    "central": "https://repo.maven.apache.org/maven2/",
+    "google": "https://dl.google.com/dl/android/maven2/"
+  },
+  "screenshots": {
+    "emulator": {
+      "sha256": "8dc2bcac4b39dc9b20b6245e0e427975fc33b6053580d7752c1353fa90c73d23",
+      "url": "https://dl.google.com/android/repository/emulator-linux_x64-17302827.zip",
+      "version": "37.4.5"
+    },
+    "platform-tools": {
+      "sha256": "dc3b78d8707b2163a510bc6a4715315e7735df71282d5112544fceeb96ad9ec8",
+      "url": "https://dl.google.com/android/repository/platform-tools_r37.0.4-linux.zip",
+      "version": "37.0.4"
+    },
+    "system-images/android-36/default/x86_64": {
+      "sha256": "e1b9d9fb665001ef27b16e57d8762a2d54aec6bff617e17506edb8676667b9da",
+      "url": "https://dl.google.com/android/repository/sys-img/android/x86_64-36_r02.zip",
+      "version": "36 r2"
+    }
+  },
+  "sdk-list": "https://dl.google.com/android/repository/repository2-3.xml",
+  "tools": {
+    "android/build-tools/37.0.0": {
+      "sha256": "01af179347cbcd9c208b7f8171f7b21f6dd1d2f85bcd15e88caa51d5d7b86060",
+      "url": "https://dl.google.com/android/repository/build-tools_r37_linux.zip",
+      "version": "37.0.0"
+    },
+    "android/platforms/android-37.0": {
+      "sha256": "840b23e827f96e64aea4c89a1194aac3dc5f6bad37edb231c5c795d890330e8d",
+      "url": "https://dl.google.com/android/repository/platform-37.0_r02.zip",
+      "version": "37.0 r2"
+    },
+    "go": {
+      "key": "EB4C1BFD4F042F6DDDCCEC917721F63BD38B4796",
+      "latest": "https://proxy.golang.org/golang.org/toolchain/@v/list",
+      "sha256": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840",
+      "signature": "https://dl.google.com/go/go{version}.linux-amd64.tar.gz.asc",
+      "url": "https://dl.google.com/go/go{version}.linux-amd64.tar.gz",
+      "version": "1.27.4"
+    },
+    "gradle": {
+      "key": "EA96F38569C044AAEF7FCF732887F479B0B9771A",
+      "latest": "https://services.gradle.org/versions/current",
+      "sha256": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+      "signature": "https://github.com/gradle/gradle-distributions/releases/download/v{version}/gradle-{version}-bin.zip.asc",
+      "url": "https://services.gradle.org/distributions/gradle-{version}-bin.zip",
+      "version": "9.9.4"
+    },
+    "java": {
+      "key": "3B04D753C9050D9A5D343F39843C48A565F8F04B",
+      "latest": "https://github.com/adoptium/temurin{major}-binaries/releases/latest",
+      "sha256": "760f91b22c3efc9bd1b64ff950598231be82928cc807e30691a0e7a2995a62c0",
+      "signature": "https://github.com/adoptium/temurin{major}-binaries/releases/download/jdk-{version}/OpenJDK{major}U-jdk_x64_linux_hotspot_{version_}.tar.gz.sig",
+      "url": "https://github.com/adoptium/temurin{major}-binaries/releases/download/jdk-{version}/OpenJDK{major}U-jdk_x64_linux_hotspot_{version_}.tar.gz",
+      "version": "25.0.5.1+2"
+    }
+  }
+}

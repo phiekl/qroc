@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<resources>
+    <color name="terminal">#050401</color>
+    <color name="amber">#FFB849</color>
+    <color name="paper">#FFE2AC</color>
+    <color name="hint">#BC9C71</color>
+    <color name="rule">#CD8E36</color>
+    <color name="pressed">#482F0C</color>
+    <color name="json_name">@color/amber</color>
+    <color name="json_string">#FFF2CB</color>
+    <color name="warning">#FF9966</color>
+    <color name="json_number">@color/warning</color>
+    <color name="json_word">#EFDA67</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:drawable="@color/hint" />
+    <item android:state_pressed="true" android:drawable="@color/paper" />
+    <item android:state_focused="true" android:drawable="@color/paper" />
+    <item android:drawable="@color/amber" />
+</selector>

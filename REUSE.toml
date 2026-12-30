@@ -1,0 +1,28 @@
+version = 1
+
+[[annotations]]
+path = [
+  ".gitignore",
+  "android/gradle/verification-keyring.keys",
+  "android/gradle/verification-metadata.xml",
+  "doc/screenshots/gen/go.mod",
+  "doc/screenshots/gen/go.sum",
+  "go.mod",
+  "go.sum",
+  "signing/cert.pem",
+  "signing/sigsum.pub",
+  "signing/ssh.pub",
+  "tools.json",
+]
+SPDX-FileCopyrightText = "NONE"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["doc/screenshots/*.gif"]
+SPDX-FileCopyrightText = "2026 Philip Eklöf"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["doc/badge_obtainium.png"]
+SPDX-FileCopyrightText = "2024 Imran Remtulla and the Obtainium contributors"
+SPDX-License-Identifier = "GPL-3.0-only"

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2026 Philip Eklöf
+
+SPDX-License-Identifier: MIT
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout style="@style/Column.Page">
+
+            <include layout="@layout/header" />
+
+            <TextView
+                android:id="@+id/title"
+                style="@style/Line.Title"
+                android:accessibilityLiveRegion="polite" />
+
+            <LinearLayout
+                android:id="@+id/scanning"
+                style="@style/Column"
+                android:layout_weight="1">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:minHeight="240dp">
+
+                    <androidx.camera.view.PreviewView
+                        android:id="@+id/preview"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:importantForAccessibility="no"
+                        android:padding="12dp"
+                        android:src="@drawable/reticle" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:background="@color/amber"
+                        android:paddingHorizontal="6dp"
+                        android:text="@string/live"
+                        android:textColor="@color/terminal"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/scan_status"
+                        style="@style/Line"
+                        android:accessibilityLiveRegion="polite" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/flash"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/Line"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="@string/protection"
+                    android:textColor="@color/hint" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/illustration"
+                style="@style/Illustration" />
+
+            <TextView
+                android:id="@+id/body"
+                style="@style/Line"
+                android:layout_marginBottom="12dp"
+                android:textIsSelectable="true" />
+
+            <LinearLayout
+                android:id="@+id/actions"
+                style="@style/Column">
+
+                <ImageView
+                    style="@style/Illustration"
+                    android:src="@drawable/lock" />
+
+                <TextView
+                    style="@style/Line"
+                    android:layout_marginBottom="8dp"
+                    android:gravity="center"
+                    android:text="@string/protection"
+                    android:textColor="@color/hint" />
+
+                <Button
+                    android:id="@+id/scan_qr"
+                    style="@style/Action.Row.Choice"
+                    android:drawableStart="@drawable/qr"
+                    android:text="@string/scan_title" />
+
+                <Button
+                    android:id="@+id/send_files"
+                    style="@style/Action.Row.Choice"
+                    android:drawableStart="@drawable/folder"
+                    android:text="@string/send_files" />
+
+                <Button
+                    android:id="@+id/send_text"
+                    style="@style/Action.Row.Choice"
+                    android:drawableStart="@drawable/text"
+                    android:text="@string/send_text" />
+
+                <LinearLayout
+                    android:id="@+id/history"
+                    style="@style/Column.Panel"
+                    android:layout_marginTop="18dp">
+
+                    <TextView
+                        style="@style/Line.Legend"
+                        android:text="@string/history" />
+
+                    <LinearLayout
+                        android:id="@+id/history_rows"
+                        style="@style/Column" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/editor"
+                style="@style/Line.Data"
+                android:background="@drawable/panel"
+                android:gravity="top|start"
+                android:hint="@string/text_hint"
+                android:importantForAutofill="no"
+                android:imeOptions="flagNoPersonalizedLearning"
+                android:inputType="textMultiLine|textNoSuggestions"
+                android:minLines="6"
+                android:padding="12dp"
+                android:saveEnabled="false"
+                android:textIsSelectable="false" />
+
+            <LinearLayout
+                android:id="@+id/receipt"
+                style="@style/Column">
+
+                <TextView
+                    style="@style/Line"
+                    android:gravity="center"
+                    android:text="@string/complete"
+                    android:textColor="@color/amber"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/sent_summary"
+                    style="@style/Line"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="12dp"
+                    android:background="@color/rule" />
+
+                <TextView
+                    style="@style/Line"
+                    android:layout_marginBottom="12dp"
+                    android:lineSpacingExtra="6dp"
+                    android:text="@string/receipt" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/toggle_json"
+                style="@style/Action.Row"
+                android:gravity="center" />
+
+            <LinearLayout
+                android:id="@+id/json_panel"
+                style="@style/Column.Panel">
+
+                <TextView
+                    style="@style/Line.Legend"
+                    android:id="@+id/data_label" />
+
+                <TextView
+                    android:id="@+id/json"
+                    style="@style/Line.Data" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/primary"
+        style="@style/Action.Primary"
+        android:layout_marginHorizontal="18dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/secondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="18dp"
+        android:layout_marginBottom="8dp" />
+</LinearLayout>
